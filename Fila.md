@@ -10,7 +10,10 @@
 
 <p>
     A melhor abstração de uma fila, é basicamente qualquer tipo de fila da vida real. O primeiro que chega, é o primeiro a sair, também conhecido como:
-    First In, First Out (FIFO) ou Last In, Last Out (LILO -> O último que chega, é o último a sair).
+    <ul>
+         <li>First In, First Out (FIFO)</li>
+         <li>Last In, Last Out (LILO -> O último que chega, é o último a sair)</li>
+    </ul>
 </p>
 
 <br/>
