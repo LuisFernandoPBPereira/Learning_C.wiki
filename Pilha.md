@@ -10,8 +10,12 @@
 
 <p>
     A melhor abstração de uma pilha, é uma pilha de pratos em uma pia. Cada vez que inserimos um prato na pilha, sempre o colocamos no topo, 
-    pois seria complicado colocá-lo na parte de baixo. <br/> A mesma coisa funciona para a remoção de um prato, sempre tiramos o prato de cima,
-    sendo assim, conseguimos entender o funcionamento de uma pilha!
+    pois seria complicado colocá-lo na parte de baixo. <br/> A mesma coisa funciona para a remoção de um prato, sempre tiramos o prato de cima.
+    Podemos compreender a pilha com dois termos: 
+    <ul>
+         <li>First In, Last Out (FILO -> O primeiro que entra, é o último a sair)</li>
+         <li>Last In, First Out (LIFO -> O último que entra, é o primeiro a sair)</li>    
+    </ul>
 </p>
 
 <br/>
