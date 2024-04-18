@@ -29,7 +29,7 @@
      <li>Criar uma struct Nó com a seguinte estrutura:</li>
 </ul>
 
-```
+```C
 typedef struct no{
 	int valor;
 	struct no *proximo;
@@ -42,7 +42,7 @@ typedef struct no{
      <li>Para inserir na fila, devemos criar a seguinte função:</li>
 </ul>
 
-```
+```C
 void inserirNaFila(No **fila, int num){
 	No *aux, *novoItem = malloc(sizeof(No));
 
@@ -73,7 +73,7 @@ void inserirNaFila(No **fila, int num){
      <li>Para remover da fila:</li>
 </ul>
 
-```
+```C
 No *removerDaFila(No **fila){
 	No *remover = NULL;
 	
@@ -93,7 +93,7 @@ No *removerDaFila(No **fila){
      <li>Para imprimir:</li>
 </ul>
 
-```
+```C
 void imprimirFila(No *fila){
 	while(fila != NULL){
 		printf("%d\n", fila->valor);
