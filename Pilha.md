@@ -31,7 +31,7 @@
      <li>Criar uma struct Nó com a seguinte estrutura:</li>
 </ul>
 
-```
+```C
 typedef struct no{
 	int valor;
 	struct no *proximo;
@@ -44,7 +44,7 @@ typedef struct no{
      <li>Criar uma função que retorna um ponteiro da struct Nó:</li>
 </ul>
 
-```
+```C
 No* empilhar(*topo){
 	No* novoItem = malloc(sizeof(No));
 	if(novoItem){
@@ -64,7 +64,7 @@ No* empilhar(*topo){
      <li>Criar uma função para desempilhar que retorna um ponteiro de struct Nó:</li>
 </ul>
 
-```
+```C
 No* desempilhar (No **topo){
 	if(*topo != NULL){
 		No *remover = *topo;
@@ -84,7 +84,7 @@ No* desempilhar (No **topo){
      <li>Para imprimir a pilha:</li>
 </ul>
 
-```
+```C
 void imprimirPilha(No *topo){
 	while(topo != NULL){
 		//Imprima aqui usando a variável topo
