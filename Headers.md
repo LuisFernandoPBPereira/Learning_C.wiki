@@ -22,7 +22,7 @@
     <li>Primeiro criamos o arquivo com o nome desejado com a extensão ".h" -> nome.h</li>
     <li>Com o arquivo criado, ele deverá estar neste formato:</li>
     
-```
+```C
     #ifndef PILHA_H
     #define PILHA_H
 
@@ -39,17 +39,19 @@
 
     #endif 
 ```
-<li>
-    <strong>#ifndef PILHA_H e #define PILHA_H</strong>: podemos ler como "Se não estiver definido (if not defined), se torna PILHA_H". 
-    Este trecho de código faz com que o conteúdo do arquivo seja aplicado apenas uma vez, evitando erros.
-</li>
-<li>
-    <strong>Funções</strong>: Bem parecido com as interfaces em POO, aqui declaramos as funções, mas não definimos suas instruções, apenas retorno, nome e parâmetros
-</li>
-<li>
-    <strong>endif</strong>: Garante que o conteúdo do arquivo foi incluído apenas uma vez.
-</li>
-</ul>
+
+> [!IMPORTANT]
+> <li>
+>     <strong>#ifndef PILHA_H e #define PILHA_H</strong>: podemos ler como "Se não estiver definido (if not defined), se torna PILHA_H". 
+>     Este trecho de código faz com que o conteúdo do arquivo seja aplicado apenas uma vez, evitando erros.
+> </li>
+> <li>
+>     <strong>Funções</strong>: Bem parecido com as interfaces em POO, aqui declaramos as funções, mas não definimos suas instruções, apenas retorno, nome e parâmetros
+> </li>
+> <li>
+>     <strong>endif</strong>: Garante que o conteúdo do arquivo foi incluído apenas uma vez.
+> </li>
+> </ul>
 
 <br/>
 
@@ -67,7 +69,7 @@
      </li>
 </ul>
 
-```
+```C
 #include "nome.h"
 
 
@@ -88,11 +90,12 @@ No *empilhar(No *pilha, int num) {
 
 <br/>
 
-<ul>
-     <li>
-         Após definir o comportamento de todas as funções, podemos importar o arquivo "nome.h" em qualquer outro arquivo ".c" para reutilizar código.
-         Apenas usando o comando #include "nome.h".
-     </li>
-</ul>
+> [!NOTE]
+> <ul>
+>      <li>
+>          Após definir o comportamento de todas as funções, podemos importar o arquivo "nome.h" em qualquer outro arquivo ".c" para reutilizar código.
+>          Apenas usando o comando #include "nome.h".
+>      </li>
+> </ul>
    
 </p>
