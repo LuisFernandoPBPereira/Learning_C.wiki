@@ -25,7 +25,7 @@
      <li>Criar uma struct Nó com a seguinte estrutura:</li>
 </ul>
 
-```
+```C
 typedef struct no{
 	int valor;
 	struct no *proximo;
@@ -34,18 +34,19 @@ typedef struct no{
 
 <br/>
 
-<ul>
-     <li>Para inserir na lista, podemos fazer 3 tipos de inserções diferentes:</li>
-     <ul>
-          <li>Inserção no Início</li>
-          <li>Inserção no Meio</li>
-          <li>Inserção no Fim</li>
-     </ul>
-</ul>
+> [!IMPORTANT]
+> <ul>
+>      <li>Para inserir na lista, podemos fazer 3 tipos de inserções diferentes:</li>
+>      <ul>
+>           <li>Inserção no Início</li>
+>           <li>Inserção no Meio</li>
+>           <li>Inserção no Fim</li>
+>      </ul>
+> </ul>
 
 <h3>Inserção no Início</h3>
 
-```
+```C
 void inserirNoInicio(No **lista, int num)
 {
   No* novoItem = malloc(sizeof(No));
@@ -64,7 +65,7 @@ void inserirNoInicio(No **lista, int num)
 
 <h3>Inserção no Meio</h3>
 
-```
+```C
 void inserirNoMeio(No **lista, int num, int anterior)
 {
   No *novoItem = malloc(sizeof(No));
@@ -98,7 +99,7 @@ void inserirNoMeio(No **lista, int num, int anterior)
 
 <h3>Inserção no Fim</h3>
 
-```
+```C
 void inserirNoFim(No **lista, int num)
 {
   No *aux, *novoItem = malloc(sizeof(No));
